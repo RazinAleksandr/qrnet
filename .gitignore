@@ -6,3 +6,4 @@ runs.log
 .DS_Store
 runs2.log
 *.pt
+dist/
