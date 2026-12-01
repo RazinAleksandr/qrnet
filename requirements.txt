@@ -1,0 +1,7 @@
+torch
+numpy
+segno
+pillow
+# only for the checks in tests/
+zxing-cpp
+pytest
